@@ -9,7 +9,7 @@ namespace WPF_Toolbox
 {
 
     [ProvideToolboxControl("WPF_Toolbox", true)]
-    public partial class Toggle : UserControl,INotifyPropertyChanged
+    public partial class Toggle : UserControl, INotifyPropertyChanged
     {
         public Toggle()
         {
@@ -60,7 +60,6 @@ namespace WPF_Toolbox
             set { SetValue(ActiveBackgroundProperty, value); OnPropertyChanged(nameof(ActiveBackground)); }
         }
 
-        // Using a DependencyProperty as the backing store for Background.  This enables animation, styling, binding, etc...
         public static readonly DependencyProperty ActiveBackgroundProperty =
             DependencyProperty.Register(nameof(ActiveBackground), typeof(Brush), typeof(Toggle), new PropertyMetadata(Brushes.Yellow, ActiveBackgroundChanged));
 
